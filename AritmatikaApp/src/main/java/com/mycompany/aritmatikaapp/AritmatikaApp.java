@@ -7,6 +7,8 @@ package com.mycompany.aritmatikaapp;
 public class AritmatikaApp {
 
     public static void main(String[] args) {
-        System.out.println("Hello World!");
+        Operation op4 = new Operation();
+        
+        System.out.println(op4.mul(5, 12));
     }
 }
