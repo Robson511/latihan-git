@@ -7,6 +7,8 @@ package com.mycompany.aritmatikaapp;
 public class AritmatikaApp {
 
     public static void main(String[] args) {
-        System.out.println("Hello World!");
+        Operation op2 = new Operation();
+		
+		System.out.println(op2.sub(6, 7));
     }
 }
